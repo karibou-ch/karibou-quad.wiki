@@ -92,5 +92,16 @@ Un badge procure au bénéficiaire des avantages commerciaux, en plus de la reco
 
 Le badge est attribué pour une année au minimum.
 
+### Sites de commerce électronique [Amazon](https://www.amazon.fr/), [ebay](http://www.ebay.com/) et [ricardo.ch](https://www.fr.ricardo.ch/)
+
+Amazon propose un pourcentage de positivité sur 12 mois. Il est possible de consulter les détails des vendeurs sur les 30 derniers jours, 90 derniers jours, 12 derniers mois et le total. Aucun badge n'est attribué. Seuls les articles sont mis en évidence et non le revendeur.
+
+Ricardo propose un système similaire mais délivre un à quatre macarons (badges) pour le vendeur et pour l'acheteur. Voici les conditions:
+* 1 macaron = 100 - 499 articles vendus, dont au moins 99% avec évaluation positive
+* 2 macarons = 500 - 999 articles vendus, dont au moins 99% avec évaluation positive
+* 3 macarons = 1000 - 4999 articles vendus, dont au moins 99% avec évaluation positive
+* 4 macarons = plus de 5000 articles vendus, dont au moins 99% avec évaluation positive
+
+Ces sites proposent d'attribuer des badges aux vendeurs (max. 3 badges) et aux acheteurs (max. 1 badge) en fonction des avis positifs
 
 
