@@ -97,11 +97,55 @@ Le badge est attribué pour une année au minimum.
 Amazon propose un pourcentage de positivité sur 12 mois. Il est possible de consulter les détails des vendeurs sur les 30 derniers jours, 90 derniers jours, 12 derniers mois et le total. Aucun badge n'est attribué. Seuls les articles sont mis en évidence et non le revendeur.
 
 Ricardo propose un système similaire mais délivre un à quatre macarons (badges) pour le vendeur et pour l'acheteur. Voici les conditions:
-* 1 macaron = 100 - 499 articles vendus, dont au moins 99% avec évaluation positive
-* 2 macarons = 500 - 999 articles vendus, dont au moins 99% avec évaluation positive
-* 3 macarons = 1000 - 4999 articles vendus, dont au moins 99% avec évaluation positive
-* 4 macarons = plus de 5000 articles vendus, dont au moins 99% avec évaluation positive
+* 1 macaron = 100 - 499 articles vendus, dont au moins 99% avec évaluation positive,
+* 2 macarons = 500 - 999 articles vendus, dont au moins 99% avec évaluation positive,
+* 3 macarons = 1000 - 4999 articles vendus, dont au moins 99% avec évaluation positive,
+* 4 macarons = plus de 5000 articles vendus, dont au moins 99% avec évaluation positive.
 
-Ces sites proposent d'attribuer des badges aux vendeurs (max. 3 badges) et aux acheteurs (max. 1 badge) en fonction des avis positifs
+Ebay un badge 'Vendeur Top Fiabilité' avec les conditions suivantes:
+* vendeur professionnel,
+* membre du programme PowerSeller,
+* taux de défaut <= 2%,
+* respect du règlement sur les pratiques de ventes,
+* min 100 transactions et 1000.- de ventes sur les 12 derniers mois,
+* taux de livraison en retard max 5%.
+
+Défauts: 
+* transaction à l'origine d'une mauvaise expérience utilisateur,
+* litiges clos sans résolution de l'acheteur,
+* transactions annulées par le vendeurs.
+
+La description d'un défaut est décrite sur plusieurs paragraphes est n'est pas très intuitif:
+> Le pourcentage maximal de transactions avec défauts ne doit pas dépasser 0,5 % sur la période d'évaluation la plus récente du vendeur.
+> Vous conserverez votre statut de vendeur Top Fiabilité tant que les défauts que vous avez reçus durant votre période d'évaluation concernent des transactions effectuées avec 3 acheteurs uniques maximum.
+> Les vendeurs ne peuvent pas avoir plus de 0,3 % de litiges clos sans résolution de la part du vendeur sur la période d'évaluation la plus récente. Cela signifie que l'acheteur a ouvert un litige, que vous n'avez pas pu le résoudre, que l'acheteur a contacté eBay ou PayPal et que nous avons tranché en faveur de l'acheteur.
+> Les vendeurs ayant réalisé au moins 400 transactions au cours des 3 derniers mois sont évalués sur la base des 3 derniers mois. Les vendeurs ayant réalisés moins de 400 transactions sont évalués sur la base des 12 derniers mois.
+> Votre taux de défaut ne sera pas visible par les acheteurs.
+
+Apparemment, les évaluations des acheteurs ne sont pas pris en compte.
+
+## Conclusion
+L'évaluation d'un service ou d'un intermédiaire est faite à l'aide:
+* de l'évaluation des usagers
+* d'un système de règles permettant d'obtenir des badges
+
+Les sites Reddit et Hacker news proposent un ranking différent pour extraire de l'information pertinente et ne se préoccupe pas de vendre. Ils se basent sur deux critères important pour leur modèle d'affaire:
+* le temps
+* le nombre de vote positif
+
+Les systèmes de règles sont simples est peuvent parfaitement s'appliquer à notre cas d'utilisation. Il est nécessaire de ne pas prendre en compte d'évaluations des utilisateurs car cette fonctionnalité n'est pas présente. Plusieurs critères sont à retenir dans notre cas:
+* le nombre de paniers vendus,
+* le nombre d'articles vendus,
+* le chiffre d'affaire moyen et total,
+* le nombre d'erreurs (transactions annulées, retour d'expérience des utilisateurs, ...),
+* le nombre d'articles moyen par transaction.
+
+Il est nécessaire de calculer à l'aide de ces critères:
+* le taux d'erreurs par transaction,
+* le taux d'erreurs par articles,
+* le taux d'erreurs en fonction du volume des ventes,
+
+Grâce aux données extraites et calculées, l'étape suivante consiste à déterminer si des regroupements peuvent être faits (mauvais/bons vendeurs). Ceci permettrait de déterminer quels pourraient être les critères d'attribution des badges pour mettre en valeur un bon vendeur ou, au contraire, être averti d'un mauvais vendeur pour une éventuelle remise à l'ordre.
+Une autre information à ressortir serait une tendance en fonction du temps. Si un bon vendeur commence à commettre trop d'erreurs, il serait intéressant qu'il soit notifier.
 
 
