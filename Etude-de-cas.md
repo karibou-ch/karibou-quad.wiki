@@ -75,3 +75,22 @@ Une pénalité est appliquée si l'url n'est pas indiquée, s'il n'y a pas d'ima
 Nous constatons cette fois-ci que le ranking est quasi linéaire en fonction du nombre de votes mais atténué par une puissance de 0.8 et inversement proportionnel par le carré (presque) de la durée.
 
 En conclusion, les deux sites on tendance à réduire l'impact du nombre de votes positifs et sont inversement proportionnel à leur durée de vie, cette dernière est amplifiée.
+
+### Site de location [Airbnb](https://www.airbnb.com)
+Airbnb est évalué sur les votes directs des utilisateurs (précision, propreté, emplacement, qualité/prix et communication).
+
+Un badge est attribué aux bons hosts en fonctions de votes et d'autres attributs:
+* taux et délai de réponse,
+* nombre se séjour minimum,
+* 80% de commentaires 5 étoiles (arrondi),
+* honore les réservations confirmées et annulent rarement.
+
+Un badge procure au bénéficiaire des avantages commerciaux, en plus de la reconnaissance auprès des clients:
+* assistance prioritaire,
+* invitations à des événements exclusifs,
+* découverte d'offre en avant-première.
+
+Le badge est attribué pour une année au minimum.
+
+
+
