@@ -20,3 +20,33 @@ Il s'agit donc de règles simples qui se basent sur des éléments statistiques.
 * taux de livraison en retard,
 * respect général d'un règlement.
 
+Chaque domaine d'activité utilise des règles adaptées à leur modèle de business.
+
+### Sites 'social bookmarking' tels que Reddit et Hackernews
+Le rang d'un article se calcule en fonction du temps et du nombre de vote positif ou négatif. Le calcul n'est pas toujours linéaire. Il est parfois exponentiel ou logarithmique.
+
+Reddit:
+[Amir Salihefendic](https://medium.com/hacking-and-gonzo/how-reddit-ranking-algorithms-work-ef111e33d0d9) présente l'algorithme dans un billet de blog. Voici le code qu'il a extrait du projet [OpenSource de Reddit](https://github.com/reddit/reddit) sur github:
+
+```python
+from datetime import datetime, timedelta
+from math import log
+
+epoch = datetime(1970, 1, 1)
+
+def epoch_seconds(date):
+    td = date - epoch
+    return td.days * 86400 + td.seconds + (float(td.microseconds) / 1000000)
+
+def score(ups, downs):
+    return ups - downs
+
+def hot(ups, downs, date):
+    s = score(ups, downs)
+    order = log(max(abs(s), 1), 10)
+    sign = 1 if s > 0 else -1 if s < 0 else 0
+    seconds = epoch_seconds(date) - 1134028003
+    return round(sign * order + seconds / 45000, 7)
+```
+A.S. propose la formulation mathématique suivante:
+
