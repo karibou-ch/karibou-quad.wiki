@@ -50,3 +50,6 @@ def hot(ups, downs, date):
 ```
 A.S. propose la formulation mathématique suivante:
 
+![représentation mathématique](https://cdn-images-1.medium.com/max/800/0*21Ezm5SbYie_a3oD.png)
+
+On remarque que le score est linéaire en fonction du temps et logarithmique en fonction du nombre de votes positifs (déduits des votes négatifs).
