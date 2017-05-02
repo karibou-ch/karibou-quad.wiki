@@ -10,12 +10,12 @@ Toutes les études réalisées sur l'existant ont révélé que les algorithmes 
 
 Il s'agit donc de règles simples qui se basent sur des éléments statistiques. Pour ne citer que quelques exemples:
 * nombre de ventes min,
-* montant de vente global minimum,
-* nombre de problèmes minimum dont l'origine est une mauvaise expérience utilisateur,
+* montant global de vente minimum,
+* nombre de problèmes minimums dont l'origine est une mauvaise expérience utilisateur,
 * transactions annulées,
 * litiges clos sans résolution,
 * avis des utilisateurs, 
-* taux de réponses du vendeur,
+* taux de réponse du vendeur,
 * délai de réponses,
 * taux de livraison en retard,
 * respect général d'un règlement.
@@ -23,7 +23,7 @@ Il s'agit donc de règles simples qui se basent sur des éléments statistiques.
 Chaque domaine d'activité utilise des règles adaptées à leur modèle de business.
 
 ### Sites 'social bookmarking' tels que Reddit et Hackernews
-Le rang d'un article se calcule en fonction du temps et du nombre de vote positif ou négatif. Le calcul n'est pas toujours linéaire. Il est parfois exponentiel ou logarithmique.
+Le rang d'un article se calcule en fonction du temps et du nombre de votes positifs ou négatifs. Le calcul n'est pas toujours linéaire. Il est parfois exponentiel ou logarithmique.
 
 [Reddit](https://www.reddit.com/):
 
@@ -56,7 +56,7 @@ A.S. propose la formulation mathématique suivante:
 On remarque que le score est linéaire en fonction du temps écoulé depuis la création du site et logarithmique en fonction du nombre de votes positifs (déduits des votes négatifs).
 
 [Hacker News](https://news.ycombinator.com/):
-Deux versions de l'algorithme de scoring a été trouvé pour Hacker News:
+Deux versions de l'algorithme de scoring ont été trouvées pour Hacker News:
 
 version 1: 
 ```python
@@ -72,18 +72,18 @@ score = (votes-1)^0.8 / (time_in_hours + 2)^1.8 * penalties
 ```
 Une pénalité est appliquée si l'url n'est pas indiquée, s'il n'y a pas d'image, ...
 
-Nous constatons cette fois-ci que le ranking est quasi linéaire en fonction du nombre de votes mais atténué par une puissance de 0.8 et inversement proportionnel par le carré (presque) de la durée.
+Nous constatons cette fois-ci que le ranking est quasi linéaire en fonction du nombre de votes, mais atténué par une puissance de 0.8 et inversement proportionnel par le carré (presque) de la durée.
 
 En conclusion, les deux sites on tendance à réduire l'impact du nombre de votes positifs et sont inversement proportionnel à leur durée de vie, cette dernière est amplifiée.
 
 ### Site de location [Airbnb](https://www.airbnb.com)
 Airbnb est évalué sur les votes directs des utilisateurs (précision, propreté, emplacement, qualité/prix et communication).
 
-Un badge est attribué aux bons hosts en fonctions de votes et d'autres attributs:
+Un badge est attribué aux bons hosts en fonction de votes et d'autres attributs:
 * taux et délai de réponse,
 * nombre se séjour minimum,
 * 80% de commentaires 5 étoiles (arrondi),
-* honore les réservations confirmées et annulent rarement.
+* honore les réservations confirmées et annule rarement.
 
 Un badge procure au bénéficiaire des avantages commerciaux, en plus de la reconnaissance auprès des clients:
 * assistance prioritaire,
@@ -96,7 +96,7 @@ Le badge est attribué pour une année au minimum.
 
 Amazon propose un pourcentage de positivité sur 12 mois. Il est possible de consulter les détails des vendeurs sur les 30 derniers jours, 90 derniers jours, 12 derniers mois et le total. Aucun badge n'est attribué. Seuls les articles sont mis en évidence et non le revendeur.
 
-Ricardo propose un système similaire mais délivre un à quatre macarons (badges) pour le vendeur et pour l'acheteur. Voici les conditions:
+Ricardo propose un système similaire, mais délivre un à quatre macarons (badges) pour le vendeur et pour l'acheteur. Voici les conditions:
 * 1 macaron = 100 - 499 articles vendus, dont au moins 99% avec évaluation positive,
 * 2 macarons = 500 - 999 articles vendus, dont au moins 99% avec évaluation positive,
 * 3 macarons = 1000 - 4999 articles vendus, dont au moins 99% avec évaluation positive,
@@ -113,7 +113,7 @@ Ebay un badge 'Vendeur Top Fiabilité' avec les conditions suivantes:
 Défauts: 
 * transaction à l'origine d'une mauvaise expérience utilisateur,
 * litiges clos sans résolution de l'acheteur,
-* transactions annulées par le vendeurs.
+* transactions annulées par le vendeur.
 
 La description d'un défaut est décrite sur plusieurs paragraphes est n'est pas très intuitif:
 > Le pourcentage maximal de transactions avec défauts ne doit pas dépasser 0,5 % sur la période d'évaluation la plus récente du vendeur.
@@ -122,21 +122,21 @@ La description d'un défaut est décrite sur plusieurs paragraphes est n'est pas
 > Les vendeurs ayant réalisé au moins 400 transactions au cours des 3 derniers mois sont évalués sur la base des 3 derniers mois. Les vendeurs ayant réalisés moins de 400 transactions sont évalués sur la base des 12 derniers mois.
 > Votre taux de défaut ne sera pas visible par les acheteurs.
 
-Apparemment, les évaluations des acheteurs ne sont pas pris en compte.
+Apparemment, les évaluations des acheteurs ne sont pas prises en compte.
 
 ## Conclusion
 L'évaluation d'un service ou d'un intermédiaire est faite à l'aide:
 * de l'évaluation des usagers
 * d'un système de règles permettant d'obtenir des badges
 
-Les sites Reddit et Hacker news proposent un ranking différent pour extraire de l'information pertinente et ne se préoccupe pas de vendre. Ils se basent sur deux critères important pour leur modèle d'affaire:
+Les sites Reddit et Hacker news proposent un ranking différent pour extraire de l'information pertinente et ne se préoccupe pas de vendre. Ils se basent sur deux critères importants pour leur modèle d'affaires:
 * le temps
-* le nombre de vote positif
+* le nombre de votes positifs
 
-Les systèmes de règles sont simples est peuvent parfaitement s'appliquer à notre cas d'utilisation. Il est nécessaire de ne pas prendre en compte d'évaluations des utilisateurs car cette fonctionnalité n'est pas présente. Plusieurs critères sont à retenir dans notre cas:
+Les systèmes de règles sont simples est peuvent parfaitement s'appliquer à notre cas d'utilisation. Il est nécessaire de ne pas prendre en compte d'évaluation des utilisateurs, car cette fonctionnalité n'est pas présente. Plusieurs critères sont à retenir dans notre cas:
 * le nombre de paniers vendus,
 * le nombre d'articles vendus,
-* le chiffre d'affaire moyen et total,
+* le chiffre d'affaires moyen et total,
 * le nombre d'erreurs (transactions annulées, retour d'expérience des utilisateurs, ...),
 * le nombre d'articles moyen par transaction.
 
@@ -146,6 +146,6 @@ Il est nécessaire de calculer à l'aide de ces critères:
 * le taux d'erreurs en fonction du volume des ventes,
 
 Grâce aux données extraites et calculées, l'étape suivante consiste à déterminer si des regroupements peuvent être faits (mauvais/bons vendeurs). Ceci permettrait de déterminer quels pourraient être les critères d'attribution des badges pour mettre en valeur un bon vendeur ou, au contraire, être averti d'un mauvais vendeur pour une éventuelle remise à l'ordre.
-Une autre information à ressortir serait une tendance en fonction du temps. Si un bon vendeur commence à commettre trop d'erreurs, il serait intéressant qu'il soit notifier.
+Une autre information à ressortir serait une tendance en fonction du temps. Si un bon vendeur commence à commettre trop d'erreurs, il serait intéressant qu'il soit notifié.
 
 
