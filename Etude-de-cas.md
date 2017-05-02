@@ -25,7 +25,8 @@ Chaque domaine d'activité utilise des règles adaptées à leur modèle de busi
 ### Sites 'social bookmarking' tels que Reddit et Hackernews
 Le rang d'un article se calcule en fonction du temps et du nombre de vote positif ou négatif. Le calcul n'est pas toujours linéaire. Il est parfois exponentiel ou logarithmique.
 
-Reddit:
+[Reddit](https://www.reddit.com/):
+
 [Amir Salihefendic](https://medium.com/hacking-and-gonzo/how-reddit-ranking-algorithms-work-ef111e33d0d9) présente l'algorithme dans un billet de blog. Voici le code qu'il a extrait du projet [OpenSource de Reddit](https://github.com/reddit/reddit) sur github:
 
 ```python
@@ -52,4 +53,25 @@ A.S. propose la formulation mathématique suivante:
 
 ![représentation mathématique](https://cdn-images-1.medium.com/max/800/0*21Ezm5SbYie_a3oD.png)
 
-On remarque que le score est linéaire en fonction du temps et logarithmique en fonction du nombre de votes positifs (déduits des votes négatifs).
+On remarque que le score est linéaire en fonction du temps écoulé depuis la création du site et logarithmique en fonction du nombre de votes positifs (déduits des votes négatifs).
+
+[Hacker News](https://news.ycombinator.com/):
+Deux versions de l'algorithme de scoring a été trouvé pour Hacker News:
+
+version 1: 
+```python
+  def calculate_score(votes, item_hour_age, gravity=1.8):
+      return (votes - 1) / pow((item_hour_age+2), gravity)
+
+score = (votes-1) / (time_in_hours + 2)^1.8
+```
+
+version 2:
+```python
+score = (votes-1)^0.8 / (time_in_hours + 2)^1.8 * penalties
+```
+Une pénalité est appliquée si l'url n'est pas indiquée, s'il n'y a pas d'image, ...
+
+Nous constatons cette fois-ci que le ranking est quasi linéaire en fonction du nombre de votes mais atténué par une puissance de 0.8 et inversement proportionnel par le carré (presque) de la durée.
+
+En conclusion, les deux sites on tendance à réduire l'impact du nombre de votes positifs et sont inversement proportionnel à leur durée de vie, cette dernière est amplifiée.
