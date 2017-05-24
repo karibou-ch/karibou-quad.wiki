@@ -1,9 +1,5 @@
-# Les Routes
-* [Statistiques des boutiques](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-vendors) `/vendor/`
-* [Statistiques d'une boutique](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-retourne-les-statistiques-dune-boutique) `/vendor/:id`
-
-## Vendors
-### Retourne les statistiques des boutiques
+# Vendors
+## Retourne les statistiques des boutiques
 Retourne une liste de boutiques avec les statistiques pour chacune d'elles. Chaque
 boutique comporte également des détails de chacun de ses clients.
 
@@ -12,12 +8,12 @@ boutique comporte également des détails de chacun de ses clients.
 /vendors/
 ```
 
-##### Exemple d'utilisation:
+##### Exemple d'utilisation
 ```
 curl -i http://localhost:8080/vendors
 ```
 
-##### Structure du résultat:
+##### Structure du résultat
 
 Attribut | Type | Description 
 ------------ | ------------- | -------------
@@ -32,7 +28,7 @@ nb_transactions | Number | nombre de paniers vendus
 customers_details | Object[] | liste de détails des clients de la boutiques
 score | Number | score pondéré total
 
-##### Structure de l'objet de l'attribut `customers_details`:
+##### Structure de l'objet de l'attribut `customers_details`
 
 Attribut | Type | Description 
 ------------ | ------------- | -------------
@@ -145,7 +141,7 @@ Les scores en pourcent sont calculés du côté client. Les cinq colonnes de dro
 
 
 
-### Retourne les statistiques d'une boutique
+## Retourne les statistiques d'une boutique
 Retourne une liste contenant une boutique. Il s'agit de la fonctionalité que la précédente
 mais pour une et une seule boutique.
 
@@ -154,7 +150,7 @@ mais pour une et une seule boutique.
 /vendors/:id
 ```
 
-##### Exemple d'utilisation:
+##### Exemple d'utilisation
 ```
 curl -i http://localhost:8080/vendors/le-nom-de-la-boutique
 ```
@@ -165,7 +161,7 @@ Attribut | Type | Description
 ------------ | ------------- | -------------
 id | String | le nom de la boutique
 
-##### Structure du résultat:
+##### Structure du résultat
 
 Le résultat retourné est identique à la route précédente. Elle retourne une liste avec 
 une seule boutique correspondant à l'id demandée.
@@ -173,3 +169,11 @@ une seule boutique correspondant à l'id demandée.
 
 
 
+
+##### Utilité
+Cette requête filtre, avant toute agrégation, par vendeur. Réduisant le temps de calcul.
+
+##### Algorithme d'agrégation
+Il s'agit du même algorithme, sauf que le vendeur est filtré lors de la première étape.
+
+##### Résultat dans le dashboard administrateur
