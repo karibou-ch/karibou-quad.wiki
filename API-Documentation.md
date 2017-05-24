@@ -1,5 +1,8 @@
-# Vendors
-## Retourne les statistiques des boutiques
+# Les Routes
+[Statistiques des boutiques](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-vendorsVendors)
+
+## Vendors
+### Retourne les statistiques des boutiques
 Retourne une liste de boutiques avec les statistiques pour chacune d'elles. Chaque
 boutique comporte également des détails de chacun de ses clients.
 
@@ -141,7 +144,7 @@ Les scores en pourcent sont calculés du côté client. Les cinq colonnes de dro
 
 
 
-## Retourne les statistiques d'une boutique
+### Retourne les statistiques d'une boutique
 Retourne une liste contenant une boutique. Il s'agit de la fonctionalité que la précédente
 mais pour une et une seule boutique.
 
