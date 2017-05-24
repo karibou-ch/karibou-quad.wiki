@@ -8,12 +8,12 @@ boutique comporte également des détails de chacun de ses clients.
 /vendors/
 ```
 
-Exemple d'utilisation:
+##### Exemple d'utilisation:
 ```
 curl -i http://localhost:8080/vendors
 ```
 
-Structure du résultat:
+##### Structure du résultat:
 
 Attribut | Type | Description 
 ------------ | ------------- | -------------
@@ -28,7 +28,7 @@ nb_transactions | Number | nombre de paniers vendus
 customers_details | Object[] | liste de détails des clients de la boutiques
 score | Number | score pondéré total
 
-Structure de l'objet de l'attribut `customers_details`:
+##### Structure de l'objet de l'attribut `customers_details`:
 
 Attribut | Type | Description 
 ------------ | ------------- | -------------
@@ -43,7 +43,7 @@ nb_transactions | Number | nombre de paniers achetés
 score | Number | score pondéré total
 score_rate | Number | score calculé par rapport au nombre de produits achetés
         
-#### Exemple de réponse
+##### Exemple de réponse
 ```JSON
 [
     {
