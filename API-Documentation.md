@@ -93,9 +93,6 @@ score_rate | Number | score calculé par rapport au nombre de produits achetés
 ```
 
 
-## Retourne les statistiques d'une boutique
-Retourne une liste contenant une boutique. Il s'agit de la fonctionalité que la précédente
-mais pour une et une seule boutique.
 
 ##### Utilité
 Le résultat permet d'obtenir les statistiques générales d'une boutique par rapport
@@ -136,6 +133,10 @@ inférées grâce à l'agrégation précédente.
 
 
 
+
+## Retourne les statistiques d'une boutique
+Retourne une liste contenant une boutique. Il s'agit de la fonctionalité que la précédente
+mais pour une et une seule boutique.
 
 ###### GET
 ```
