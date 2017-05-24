@@ -177,3 +177,10 @@ Cette requête filtre, avant toute agrégation, par vendeur. Réduisant le temps
 Il s'agit du même algorithme, sauf que le vendeur est filtré lors de la première étape.
 
 ##### Résultat dans le dashboard administrateur
+
+[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-base.jpg|alt=vendors result]]
+[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-issues.jpg|alt=vendors result]]
+[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-amount.jpg|alt=vendors result]]
+[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-time.jpg|alt=vendors result]]
+[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-details.jpg|alt=vendors result]]
+
