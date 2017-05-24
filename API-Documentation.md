@@ -198,3 +198,4 @@ Les deux graphiques suivants représentent l'évolution des problèmes, du score
 Cette vue liste les acheteurs de la boutique en fonction du score qu'ils ont auprès d'elle.
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-details.jpg|alt=vendors result]]
 
+## Relation boutique-acheteur
