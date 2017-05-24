@@ -201,3 +201,20 @@ Cette vue liste les acheteurs de la boutique en fonction du score qu'ils ont aup
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-details.jpg|alt=vendors result]]
 
 ## Relation boutique-acheteur
+### Retourne les statistiques d'une boutique avec ses acheteurs
+
+###### GET
+```
+/transactions/:vendorid/:customerid/
+```
+
+##### Exemple d'utilisation
+```
+curl -i http://localhost:8080/transactions/une-boutique/348930209/
+```
+
+##### Structure du résultat
+##### Exemple de réponse
+##### Utilité
+##### Algorithme d'agrégation
+##### Résultat dans le dashboard administrateur
