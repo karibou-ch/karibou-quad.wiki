@@ -1,6 +1,8 @@
 # Les routes
-* [Statistiques des boutiques](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-retourne-les-statistiques-des-boutiques)
-* [Statistiques d'une boutique](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-retourne-les-statistiques-dune-boutique)
+* [Statistiques des boutiques](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-retourne-les-statistiques-des-boutiques) `/vendors/`
+* [Statistiques d'une boutique](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-retourne-les-statistiques-dune-boutique) `/vendors/:id`
+* [Statistiques boutique-acheteur](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-relation-boutique-acheteur) `/transactions/:vendorid/:customerid/`
+
 
 
 ## Vendors
