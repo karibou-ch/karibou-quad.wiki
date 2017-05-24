@@ -161,7 +161,7 @@ Attribut | Type | Description
 ------------ | ------------- | -------------
 id | String | le nom de la boutique
 
-Structure du résultat:
+##### Structure du résultat:
 
 Le résultat retourné est identique à la route précédente. Elle retourne une liste avec 
 une seule boutique correspondant à l'id demandée.
