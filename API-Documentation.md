@@ -126,6 +126,13 @@ de chaque client dans une liste et en calculant pour la boutique toutes les stat
 inférées grâce à l'agrégation précédente.
 
 ##### Résultat dans le dashboard administrateur
+Les scores en pourcent sont calculés du côté client. Les cinq colonnes de droite indiquent respecivement
+* le chiffre d'affaire de la boutique
+* le nombre de clients total
+* le pourcentage de clients concernés
+* le score en pourcent par produits
+* le score en pourcent par paniers
+
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors.jpg|alt=vendors result]]
 
 
