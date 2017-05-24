@@ -92,9 +92,50 @@ score_rate | Number | score calculé par rapport au nombre de produits achetés
 ]
 ```
 
+
 ## Retourne les statistiques d'une boutique
 Retourne une liste contenant une boutique. Il s'agit de la fonctionalité que la précédente
 mais pour une et une seule boutique.
+
+##### Utilité
+Le résultat permet d'obtenir les statistiques générales d'une boutique par rapport
+à plusieurs variables :
+* Le score pondéré total de la boutique
+* Le nombre de produits vendurs
+* Le nombre de paniers vendus
+* Le nombre de clients
+* Le nombre de problèmes pour chaque classe de problèmes
+* Le chiffre d'affaire
+* La liste des clients avec des informations sur les problèmes rencontrés
+
+A partir de ces informations, il est possible d'en déduire d'autres:
+* Le score en % par rapport aux nombres de produits vendus
+* Le score en % par rapport aux nombres de paniers vendus
+* Le pourcentage de client impactés par des problèmes
+
+##### Algorithme d'agrégation
+Pour obtenir des informations sur les produits et sur les transactions, il est nécessaire
+d'agréger les enregistrements. 
+
+Tout d'abord, il faut dérouler chaque commande pour obtenir
+un achat par ligne, appliquer à cette ligne une information s'il s'agit d'un problème et lui
+ajouter l'id de l'acheteur.
+
+Ensuite, une première agrégation regroupe chaque couple boutique-acheteur pour compter les problèmes,
+montants, nombre de produits et de paniers vendus.
+
+Finalement, une dernière agrégation qui regroupe la boutique en ajoutant les informations
+de chaque client dans une liste et en calculant pour la boutique toutes les statistiques
+inférées grâce à l'agrégation précédente.
+
+##### Résultat dans le dashboard administrateur
+[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors.jpg|alt=vendors result]]
+
+
+
+
+
+
 
 ###### GET
 ```
