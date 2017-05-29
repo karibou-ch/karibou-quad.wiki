@@ -201,7 +201,8 @@ Cette vue liste les acheteurs de la boutique en fonction du score qu'ils ont aup
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-details.jpg|alt=vendors result]]
 
 ## Relation boutique-acheteur
-### Retourne les statistiques d'une boutique avec ses acheteurs
+### Retourne les statistiques d'une boutique avec ses clients
+Cette requête filtre les toutes les commandes d'un client auprès d'une boutique
 
 ###### GET
 ```
@@ -212,9 +213,19 @@ Cette vue liste les acheteurs de la boutique en fonction du score qu'ils ont aup
 ```
 curl -i http://localhost:8080/transactions/une-boutique/348930209/
 ```
+##### Paramètres
+
+Attribut | Type | Description 
+------------ | ------------- | -------------
+vendorid | String | le nom de la boutique
+customerid | Number | l'identidiant numérique du client
+
 
 ##### Structure du résultat
-##### Exemple de réponse
+Il s'agit de la même structure que le fichier `order.json`.
+
 ##### Utilité
-##### Algorithme d'agrégation
+Permet de lister et d'identifer quel commande a posé problème.
+
 ##### Résultat dans le dashboard administrateur
+Pour l'instant, le résultat est affiché sous forme `JSON` dans le navigateur
