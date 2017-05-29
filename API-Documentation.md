@@ -321,4 +321,4 @@ Il s'agit de la même structure que le fichier `order.json`.
 Permet de lister et d'identifer quel commande a posé problème.
 
 ##### Résultat dans le dashboard administrateur
-Pour l'instant, le résultat est affiché sous forme `JSON` dans le navigateur
+Pour l'instant, le résultat est affiché au format `JSON` dans le navigateur.
