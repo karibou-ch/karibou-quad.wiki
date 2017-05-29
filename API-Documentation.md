@@ -1,6 +1,6 @@
 # Les routes
-* [Statistiques des boutiques](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-retourne-les-statistiques-des-boutiques) `/vendors/`
-* [Statistiques d'une boutique](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-retourne-les-statistiques-dune-boutique) `/vendors/:id/`
+* [Statistiques des boutiques](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-statistiques-des-boutiques) `/vendors/`
+* [Statistiques d'une boutique](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-statistiques-dune-boutique) `/vendors/:id/`
 * [Statistiques d'une boutique en fonction du temps](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-statistiques-des-boutiques-en-fonction-du-temps) `/vendors/:id/date/`
 * [Statistiques boutique-acheteur](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-relation-boutique-acheteur) `/transactions/:vendorid/:customerid/`
 
@@ -149,9 +149,9 @@ Les scores en pourcent sont calculés du côté client. Les cinq colonnes de dro
 
 
 ## Statistiques d'une boutique
-### Retourne les statistiques d'une boutique
-Retourne une liste contenant une boutique. Il s'agit de la fonctionalité que la précédente
-mais pour une et une seule boutique.
+### Retourne les statistiques d'une boutique en particulier
+Retourne une liste contenant une boutique. Il s'agit de la même fonctionnalité que la précédente
+mais pour une et une seule boutique. Retourne toutefois la boutique dans une liste.
 
 ###### GET
 ```
