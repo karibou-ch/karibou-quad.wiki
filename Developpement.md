@@ -23,4 +23,14 @@ Un client réalisé avec Angular 4, TypeScript et Chartjs a permis de représent
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/architecture.png|alt=architecture]]
   
 ## Améliorations
-TODO
+* Renommer le dossier karibou-quad/test en karibou-quad/database
+* Déplacer le traitement de l'information sur le serveur :
+  * scores en % calculé par le serveur et non par le client,
+  * pourcentage des clients impactés calculé sur le serveur,
+  * arrondir les décimales sur le serveur,
+  * réaliser les tris sur le serveur.
+* Améliorer le format d'input des composants 'chart/plot'
+* Prendre en compte la dernière mise-à-jour des issues/status du fichier `order.json`
+* Ajouter des types représentant la structure d'une réponse du serveur
+* Calculer un score global unique en fonction des scores et des clients impactés
+* Ajouter des onglets dans les détails d'une boutique pour regrouper les charts
