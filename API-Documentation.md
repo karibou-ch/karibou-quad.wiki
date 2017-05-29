@@ -295,7 +295,7 @@ Les deux graphiques suivants représentent l'évolution des problèmes, du score
 
 ## Relation boutique-acheteur
 ### Retourne les statistiques d'une boutique avec ses clients
-Cette requête filtre les toutes les commandes d'un client auprès d'une boutique
+Cette requête filtre toutes les commandes d'un client auprès d'une boutique
 
 ###### GET
 ```
