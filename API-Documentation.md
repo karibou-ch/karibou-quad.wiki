@@ -284,7 +284,7 @@ nb_customers | Number | le nombre de clients
 Cette requête permet d'illustrer une tendance pour la boutique
 
 ##### Algorithme d'agrégation
-Il s'agit des mêmes algorithmes que les deux premières routes mais les données sont regroupée par mois.
+Il s'agit des mêmes algorithmes que les deux premières routes, mais les données sont regroupées par mois.
 
 ##### Résultat dans le dashboard administrateur
 
