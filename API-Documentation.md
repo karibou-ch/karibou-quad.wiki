@@ -197,7 +197,7 @@ Les deux graphiques ci-dessous indiquent le taux de clients impactés et le chif
 Les deux graphiques suivants représentent l'évolution des problèmes, du score et des différentes autres métriques en fonction du temps.
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-time.jpg|alt=vendors result]]
 
-Cette vue liste les acheteurs de la boutique en fonction du score qu'ils ont auprès d'elle.
+Cette vue liste les acheteurs de la boutique en fonction du score qu'ils ont auprès d'elle. Si nous cliquons sur un client, nous pouvons apercevoir au format `JSON` toutes les commandes de ce client auprès de la boutique (Réf.: [Statistiques boutique-acheteur](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-relation-boutique-acheteur)).
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-details.jpg|alt=vendors result]]
 
 ## Relation boutique-acheteur
