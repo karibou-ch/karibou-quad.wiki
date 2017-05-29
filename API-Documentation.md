@@ -6,8 +6,8 @@
 
 
 
-## Vendors
-### Retourne les statistiques des boutiques
+## Statistiques des boutiques
+### Retourne les statistiques de toutes les boutiques
 Retourne une liste de boutiques avec les statistiques pour chacune d'elles. Chaque
 boutique comporte également des détails de chacun de ses clients.
 
@@ -148,7 +148,7 @@ Les scores en pourcent sont calculés du côté client. Les cinq colonnes de dro
 
 
 
-
+## Statistiques d'une boutique
 ### Retourne les statistiques d'une boutique
 Retourne une liste contenant une boutique. Il s'agit de la fonctionalité que la précédente
 mais pour une et une seule boutique.
