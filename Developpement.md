@@ -36,3 +36,5 @@ Un client réalisé avec Angular 4, TypeScript et Chartjs a permis de représent
 * Ajouter des onglets dans les détails d'une boutique pour regrouper les charts
 * La route `/vendors/:id/` ne devrait retourner qu'une boutique et non pas une boutique dans une liste
 * Utiliser une enveloppe `data` pour le format de retour de l'API Rest est parfois conseillé
+* Détails visuel des paniers d'un client auprès d'une boutique au lieu du format `JSON`
+* Calculer une tendance des derniers mois en fonction de la durée totale
