@@ -1,14 +1,14 @@
 # Développement d'un prototype
 Le présent prototype permet d'afficher des statistiques pertinentes sur une boutique 
-et illustre certaines information à l'aide de graphique.
+et illustre certaines informations à l'aide de graphique.
 
 Ce prototype n'était pas prévu dans les jalons du projet. Il a toutefois été élaboré 
-pour apporter une représentation graphique des statistiques et, surtout, une interractivité
+pour apporter une représentation graphique des statistiques et, surtout, une interactivité
 entre les différentes informations.
 
 Le jeu de données a été fourni au format JSON et a été exporté d'une base de données MangoDB 3.
 
-Pour exploiter la puissance des fonctions d'aggrégation d'une base de données et pour garder un format proche 
+Pour exploiter la puissance des fonctions d'agrégation d'une base de données et pour garder un format proche 
 du jeu de données initial, le prototype se base sur une base de données MongoDB 3.X. Pour simuler
 une telle base de données, celle-ci est exécutée dans un container Docker. Le build permet de corriger 
 le format des dates en transformant des chaînes de caractères au format `ISODate`.
@@ -16,6 +16,7 @@ le format des dates en transformant des chaînes de caractères au format `ISODa
 Une API Rest a été réalisée à l'aide de NodeJS, Express et Mongoose pour interroger la base de données et 
 extraire des statistiques pour chaque boutique et pour chaque transaction.
 La documentation est disponible [ici](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation)
+
 Un client réalisé avec Angular 4, TypeScript et Chartjs a permis de représenter les données.
 
 TODO: 
