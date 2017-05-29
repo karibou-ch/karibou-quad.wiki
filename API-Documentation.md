@@ -200,6 +200,46 @@ Les deux graphiques suivants représentent l'évolution des problèmes, du score
 Cette vue liste les acheteurs de la boutique en fonction du score qu'ils ont auprès d'elle. Si nous cliquons sur un client, nous pouvons apercevoir au format `JSON` toutes les commandes de ce client auprès de la boutique (Réf.: [Statistiques boutique-acheteur](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-relation-boutique-acheteur)).
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-details.jpg|alt=vendors result]]
 
+## Statistiques des boutiques en fonction du temps
+### Retourne les statistiques d'une boutique en agrégeant les données par mois
+
+###### GET
+```
+/vendors/:vendorid/date/
+```
+
+##### Exemple d'utilisation
+```
+curl -i http://localhost:8080/vendors/le-nom-de-la-boutique/date
+```
+##### Paramètre
+
+Attribut | Type | Description 
+------------ | ------------- | -------------
+vendorid | String | le nom de la boutique
+
+
+##### Structure du résultat
+Chaque donnée statistique et agrégée par mois.
+
+Attribut | Type | Description 
+------------ | ------------- | -------------
+year | Number | l'année
+month | Number | le mois
+issue_missing_product | Number | nombre de produits manquants parmi tous les articles
+issue_wrong_product_quality_failure | Number | nombre de produits comportant des problèmes de qualités détecté par la boutique
+issue_wrong_product_quality_fulfilled | Number | nombre de produits comportant des problèmes de qualités non répertoriés par la boutique
+score | Number | score pondéré total
+nb_items | Number | nombre d'articles vendus (somme des quantités (qty))
+price_diff | Number | la différence de prix de tous les articles
+finalprice | Number | chiffre d'affaire total de la boutique
+nb_transactions | Number | nombre de paniers vendus
+nb_customers | Number | le nombre de clients
+
+
+
+
+
 ## Relation boutique-acheteur
 ### Retourne les statistiques d'une boutique avec ses clients
 Cette requête filtre les toutes les commandes d'un client auprès d'une boutique
