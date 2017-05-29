@@ -195,9 +195,6 @@ Parmi les trois graphiques ci-dessous, les premiers représentent les erreurs pa
 Les deux graphiques ci-dessous indiquent le taux de clients impactés et le chiffre d'affaire de la boutique en fonction du top 4.
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-amount.jpg|alt=vendors result]]
 
-Les deux graphiques suivants représentent l'évolution des problèmes, du score et des différentes autres métriques en fonction du temps.
-[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-time.jpg|alt=vendors result]]
-
 Cette vue liste les acheteurs de la boutique en fonction du score qu'ils ont auprès d'elle. Si nous cliquons sur un client, nous pouvons apercevoir au format `JSON` toutes les commandes de ce client auprès de la boutique (Réf.: [Statistiques boutique-acheteur](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation#user-content-relation-boutique-acheteur)).
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-details.jpg|alt=vendors result]]
 
@@ -237,7 +234,16 @@ finalprice | Number | chiffre d'affaire total de la boutique
 nb_transactions | Number | nombre de paniers vendus
 nb_customers | Number | le nombre de clients
 
+##### Exemple de réponse
 
+##### Utilité
+
+##### Algorithme d'agrégation
+
+##### Résultat dans le dashboard administrateur
+
+Les deux graphiques suivants représentent l'évolution des problèmes, du score et des différentes autres métriques en fonction du temps.
+[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/vendors-time.jpg|alt=vendors result]]
 
 
 
