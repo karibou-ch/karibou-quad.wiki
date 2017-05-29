@@ -19,6 +19,9 @@ La documentation est disponible [ici](https://github.com/karibou-ch/karibou-quad
 
 Un client réalisé avec Angular 4, TypeScript et Chartjs a permis de représenter les données.
 
+## Schéma de l'architecture
+[[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/architecture.png|alt=architecture]]
+  
 TODO: 
 * architecture docker/angular/apirest
 * Améliorations
