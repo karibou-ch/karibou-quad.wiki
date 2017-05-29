@@ -5,3 +5,5 @@
 [Analyse](https://github.com/karibou-ch/karibou-quad/wiki/Analysis)
 
 [Développement](https://github.com/karibou-ch/karibou-quad/wiki/Developpement)
+
+[API Documentation](https://github.com/karibou-ch/karibou-quad/wiki/API-Documentation)
