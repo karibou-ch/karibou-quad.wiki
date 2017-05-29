@@ -34,3 +34,5 @@ Un client réalisé avec Angular 4, TypeScript et Chartjs a permis de représent
 * Ajouter des types représentant la structure d'une réponse du serveur
 * Calculer un score global unique en fonction des scores et des clients impactés
 * Ajouter des onglets dans les détails d'une boutique pour regrouper les charts
+* La route `/vendors/:id/` ne devrait retourner qu'une boutique et non pas une boutique dans une liste
+* Utiliser une enveloppe `data` pour le format de retour de l'API Rest est parfois conseillé
