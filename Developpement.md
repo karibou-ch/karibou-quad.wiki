@@ -21,7 +21,7 @@ Un client réalisé avec Angular 4, TypeScript et Chartjs a permis de représent
 
 ## Schéma de l'architecture
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/architecture.png|alt=architecture]]
-
+  
 TODO: 
 * architecture docker/angular/apirest
 * Améliorations
