@@ -236,9 +236,55 @@ nb_customers | Number | le nombre de clients
 
 ##### Exemple de réponse
 
+```JSON
+[
+  {
+    "issue_missing_product": 0,
+    "issue_wrong_product_quality_failure": 0,
+    "issue_wrong_product_quality_fulfilled": 0,
+    "score": 0,
+    "nb_items": 26,
+    "price_diff": 0,
+    "finalprice": 161.2,
+    "year": 2016,
+    "month": 8,
+    "nb_transactions": 4,
+    "nb_customers": 4
+  },
+  {
+    "issue_missing_product": 0,
+    "issue_wrong_product_quality_failure": 0,
+    "issue_wrong_product_quality_fulfilled": 0,
+    "score": 0,
+    "nb_items": 28,
+    "price_diff": 0,
+    "finalprice": 122.5,
+    "year": 2016,
+    "month": 7,
+    "nb_transactions": 6,
+    "nb_customers": 4
+  },
+  {
+    "issue_missing_product": 2,
+    "issue_wrong_product_quality_failure": 2,
+    "issue_wrong_product_quality_fulfilled": 2,
+    "score": 14,
+    "nb_items": 238,
+    "price_diff": 0,
+    "finalprice": 1210.6,
+    "year": 2016,
+    "month": 6,
+    "nb_transactions": 23,
+    "nb_customers": 14
+  }
+]
+```
+
 ##### Utilité
+Cette requête permet d'illustrer une tendance pour la boutique
 
 ##### Algorithme d'agrégation
+Il s'agit des mêmes algorithmes que les deux premières routes mais les données sont regroupée par mois.
 
 ##### Résultat dans le dashboard administrateur
 
