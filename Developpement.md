@@ -22,7 +22,7 @@ Un client réalisé avec Angular 4, TypeScript et Chartjs a permis de représent
 ## Schéma de l'architecture
 [[https://raw.githubusercontent.com/wiki/karibou-ch/karibou-quad/architecture.png|alt=architecture]]
   
-## Améliorations
+## Améliorations et poursuite des travaux
 * Renommer le dossier karibou-quad/test en karibou-quad/database
 * Déplacer le traitement de l'information sur le serveur :
   * scores en % calculé par le serveur et non par le client,
