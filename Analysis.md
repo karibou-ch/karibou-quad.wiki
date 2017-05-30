@@ -1,4 +1,4 @@
-# Analyse et développement
+# Analyse
 L'analyse du problème a débuté par l'exploration des données. 
 
 La figure ci-dessous est une représentation simplifiée du format de 
