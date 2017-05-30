@@ -9,17 +9,17 @@ données transmises illustrée à l'aide d'un modèle entité-association:
 Une association `1 - n` entre une entité A et B signifie que l'entité A reliée à une entité B au plus 
 et qu'une entité B est reliée à plusieurs entités A.
 
-Seuls les attributs permettant d'extraire une information pertinente sont présentées dans ce modèle. 
+Seuls les attributs permettant d'extraire une information pertinente sont présentés dans ce modèle. 
 Les attributs suivants sont utilisés pour extraire des données statistiques importantes:
 * `estimatedprice`: est le prix indicatif d'un article,
 * `finalprice`: est le prix final de l'article si la quantité a varié. Il s'agit déjà du total relatif au nombre
 d'articles vendus,
-* `qty`: est le nombre d'article vendus,
+* `qty`: est le nombre d'articles vendus,
 * `status`: précise si l'article a été considéré comme envoyé de la part de la boutique (`fulfilled`) ou si un problème
 a été observé,
 * `issue`: est présent si un problème a été détecté par un acheteur et a été reporté à la centrale de Karibou.
 Les trois options sont:
-    * `issue_no_issue` si une annulation de status a été réalisé,
+    * `issue_no_issue` si une annulation de statuts a été réalisée,
     * `issue_missing_product` si le produit n'a pas été livré, 
     * `issue_wrong_product_quality` si le produit est de mauvaise qualité.
     
@@ -28,7 +28,7 @@ La fin de cette [section](https://github.com/karibou-ch/karibou-quad#user-conten
 pondérer un problème. Elle n'a pas été prise en compte lors de l'importation des données dans Weka et R.
     
 ### Extraction JSON to CSV
-Un premier prototype permettait de lire le jeu de données et de le transformer en format tabulaire (CSV). 
+Un prototype permettait de lire le jeu de données et de le transformer en format tabulaire (CSV). 
 Il a été développé à l'aide de Python 3. Chaque ligne correspondait à un article, un acheteur et un vendeur. Une colonne
 précisait si un problème avait été observé. Il est compatible avec les premières versions du fichier JSON 
 (dernier commit: [0fb8f3d](https://github.com/karibou-ch/karibou-quad/commit/0fb8f3d6c3f41ee73bd667383b116c4bdbd645ab#diff-e238df3d779e035c22d225942283df84)).
