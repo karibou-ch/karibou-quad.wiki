@@ -28,23 +28,23 @@ Attribut | Type | Description
 _id | String | le nom de la boutique
 customers | Number | nombre de clients différents
 issue_missing_product | Number | nombre de produits manquants parmi tous les articles
-issue_wrong_product_quality_failure | Number | nombre de produits comportant des problèmes de qualités détecté par la boutique
+issue_wrong_product_quality_failure | Number | nombre de produits comportant des problèmes de qualités détectés par la boutique
 issue_wrong_product_quality_fulfilled | Number | nombre de produits comportant des problèmes de qualités non répertoriés par la boutique
-amount | Number | chiffre d'affaire total de la boutique
+amount | Number | chiffre d'affaires total de la boutique
 nb_items | Number | nombre d'articles vendus (somme des quantités (qty))
 nb_transactions | Number | nombre de paniers vendus
-customers_details | Object[] | liste de détails des clients de la boutiques
+customers_details | Object[] | liste de détails des clients de la boutique
 score | Number | score pondéré total
 
 ##### Structure de l'objet de l'attribut `customers_details`
 
 Attribut | Type | Description 
 ------------ | ------------- | -------------
-id | Number| l'identidiant numérique du client
+id | Number| l'identifiant numérique du client
 pseudo | String | pseudo anonymisé du client
 amount | Number | dépense du client réalisé auprès de la boutique
 issue_missing_product | Number | nombre de produits manquants parmi tous les articles
-issue_wrong_product_quality_failure | Number | nombre de produits comportant des problèmes de qualités détecté par la boutique
+issue_wrong_product_quality_failure | Number | nombre de produits comportant des problèmes de qualités détectés par la boutique
 issue_wrong_product_quality_fulfilled | Number | nombre de produits comportant des problèmes de qualités non répertoriés par la boutique
 nb_items | Number | nombre d'articles achetés 
 nb_transactions | Number | nombre de paniers achetés 
@@ -225,12 +225,12 @@ Attribut | Type | Description
 year | Number | l'année
 month | Number | le mois
 issue_missing_product | Number | nombre de produits manquants parmi tous les articles
-issue_wrong_product_quality_failure | Number | nombre de produits comportant des problèmes de qualités détecté par la boutique
+issue_wrong_product_quality_failure | Number | nombre de produits comportant des problèmes de qualités détectés par la boutique
 issue_wrong_product_quality_fulfilled | Number | nombre de produits comportant des problèmes de qualités non répertoriés par la boutique
 score | Number | score pondéré total
 nb_items | Number | nombre d'articles vendus (somme des quantités (qty))
 price_diff | Number | la différence de prix de tous les articles
-finalprice | Number | chiffre d'affaire total de la boutique
+finalprice | Number | chiffre d'affaires total de la boutique
 nb_transactions | Number | nombre de paniers vendus
 nb_customers | Number | le nombre de clients
 
